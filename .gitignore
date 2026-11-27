@@ -1,0 +1,12 @@
+# Bỏ qua thư mục Editor
+Assets/Editor/
+Assets/Editor.meta
+
+# Bỏ qua file tạm của Unity (khuyên dùng)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
